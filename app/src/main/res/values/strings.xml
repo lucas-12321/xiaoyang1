@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">流程审批</string>
+
+    <!-- Auth -->
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="email">邮箱</string>
+    <string name="password">密码</string>
+    <string name="confirm_password">确认密码</string>
+    <string name="display_name">姓名</string>
+    <string name="no_account">没有账号？去注册</string>
+    <string name="has_account">已有账号？去登录</string>
+    <string name="logout">退出登录</string>
+
+    <!-- Home -->
+    <string name="tab_my_requests">我的申请</string>
+    <string name="tab_pending_approval">待我审批</string>
+
+    <!-- Workflow -->
+    <string name="create_workflow">新建申请</string>
+    <string name="workflow_detail">申请详情</string>
+    <string name="title">标题</string>
+    <string name="description">描述</string>
+    <string name="select_approver">选择审批人</string>
+    <string name="submit">提交申请</string>
+
+    <!-- Status -->
+    <string name="status_pending">待审批</string>
+    <string name="status_approved">已批准</string>
+    <string name="status_rejected">已驳回</string>
+
+    <!-- Actions -->
+    <string name="approve">批准</string>
+    <string name="reject">驳回</string>
+    <string name="reject_reason">驳回原因</string>
+    <string name="reason_hint">请输入驳回原因</string>
+    <string name="confirm_reject">确认驳回</string>
+    <string name="cancel">取消</string>
+
+    <!-- Fields -->
+    <string name="created_by">创建人</string>
+    <string name="assigned_to">审批人</string>
+    <string name="created_at">创建时间</string>
+    <string name="updated_at">更新时间</string>
+    <string name="approved_at">批准时间</string>
+    <string name="rejected_at">驳回时间</string>
+
+    <!-- Empty state -->
+    <string name="no_requests">暂无申请</string>
+    <string name="no_pending">暂无待审批</string>
+
+    <!-- Errors -->
+    <string name="field_required">此项为必填</string>
+    <string name="invalid_email">邮箱格式不正确</string>
+    <string name="password_too_short">密码至少6位</string>
+    <string name="password_not_match">两次密码不一致</string>
+    <string name="reason_required">请填写驳回原因</string>
+    <string name="select_approver_required">请选择审批人</string>
+</resources>

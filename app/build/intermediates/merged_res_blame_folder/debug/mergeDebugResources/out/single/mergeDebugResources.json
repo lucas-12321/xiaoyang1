@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "C:\\Users\\15521\\.gradle\\daemon\\8.9\\com.flowapproval.app-debug-53:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\15521\\.gradle\\daemon\\8.9\\com.flowapproval.app-main-55:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.flowapproval.app-debug-53:/drawable_login_image.png.flat",
+        "source": "com.flowapproval.app-main-55:/drawable/login_image.png"
+    },
+    {
+        "merged": "com.flowapproval.app-debug-53:/drawable_approved_image.png.flat",
+        "source": "com.flowapproval.app-main-55:/drawable/approved_image.png"
+    },
+    {
+        "merged": "C:\\Users\\15521\\.gradle\\daemon\\8.9\\com.flowapproval.app-debug-53:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\15521\\.gradle\\daemon\\8.9\\com.flowapproval.app-main-55:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\15521\\.gradle\\daemon\\8.9\\com.flowapproval.app-debug-53:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\15521\\.gradle\\daemon\\8.9\\com.flowapproval.app-main-55:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\15521\\.gradle\\daemon\\8.9\\com.flowapproval.app-debug-53:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\15521\\.gradle\\daemon\\8.9\\com.flowapproval.app-main-55:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.flowapproval.app-debug-53:/drawable_rejected_image.png.flat",
+        "source": "com.flowapproval.app-main-55:/drawable/rejected_image.png"
+    }
+]
